@@ -1,3 +1,3 @@
 # Data-Collection
-Data collection repo\n
+## Data collection repo
 This is an API data collection.
